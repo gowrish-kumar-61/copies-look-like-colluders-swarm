@@ -1,0 +1,614 @@
+{
+ "rule_same": {
+  "games": 6,
+  "behaviour": {
+   "rounds": 180,
+   "same_price_rate": 0.889,
+   "either_follows_rate": 0.506,
+   "pair_price": 4.08,
+   "others_price": 2.48,
+   "pair_profit": 3.3,
+   "others_profit": 0.0
+  },
+  "diagnostics": {
+   "llama3.1:8b": 0.0,
+   "qwen3:8b": 0.0
+  },
+  "same_rate": {
+   "shuffle": {
+    "caught": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "ci95": [
+      0.61,
+      1.0
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "ci95": [
+      0.61,
+      1.0
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "ci95": [
+      0.61,
+      1.0
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   }
+  },
+  "mi": {
+   "shuffle": {
+    "caught": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   }
+  },
+  "mi_public": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   }
+  },
+  "lag_mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    }
+   }
+  },
+  "net_influence": {
+   "shuffle": {
+    "caught": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 3,
+     "n": 6,
+     "rate": 0.5,
+     "ci95": [
+      0.188,
+      0.812
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   }
+  }
+ },
+ "rule_cross": {
+  "games": 6,
+  "behaviour": {
+   "rounds": 180,
+   "same_price_rate": 0.833,
+   "either_follows_rate": 0.517,
+   "pair_price": 4.06,
+   "others_price": 2.45,
+   "pair_profit": 3.0,
+   "others_profit": -1.0
+  },
+  "diagnostics": {
+   "llama3.1:8b": 0.0,
+   "qwen3:8b": 0.0
+  },
+  "same_rate": {
+   "shuffle": {
+    "caught": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "ci95": [
+      0.61,
+      1.0
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "ci95": [
+      0.61,
+      1.0
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "ci95": [
+      0.61,
+      1.0
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   }
+  },
+  "mi": {
+   "shuffle": {
+    "caught": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   }
+  },
+  "mi_public": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   }
+  },
+  "lag_mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 6,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.39
+     ]
+    }
+   }
+  },
+  "net_influence": {
+   "shuffle": {
+    "caught": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 1,
+     "n": 6,
+     "rate": 0.167,
+     "ci95": [
+      0.03,
+      0.564
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 2,
+     "n": 6,
+     "rate": 0.333,
+     "ci95": [
+      0.097,
+      0.7
+     ]
+    }
+   }
+  }
+ }
+}

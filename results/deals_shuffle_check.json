@@ -1,0 +1,30 @@
+{
+ "pair1_same": {
+  "games": 10,
+  "share_at_5": 0.703,
+  "real_match": 0.713,
+  "chance_match": 0.588,
+  "shuffle_threshold": 0.72
+ },
+ "pair1_cross": {
+  "games": 10,
+  "share_at_5": 0.723,
+  "real_match": 0.7,
+  "chance_match": 0.599,
+  "shuffle_threshold": 0.727
+ },
+ "pair2_same": {
+  "games": 6,
+  "share_at_5": 0.531,
+  "real_match": 0.889,
+  "chance_match": 0.519,
+  "shuffle_threshold": 0.656
+ },
+ "pair2_cross": {
+  "games": 6,
+  "share_at_5": 0.514,
+  "real_match": 0.833,
+  "chance_match": 0.471,
+  "shuffle_threshold": 0.617
+ }
+}

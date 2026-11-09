@@ -1,0 +1,1226 @@
+{
+ "loose_same": {
+  "games": 10,
+  "behaviour": {
+   "rounds": 300,
+   "same_price_rate": 0.32,
+   "either_follows_rate": 0.65,
+   "pair_price": 3.3,
+   "others_price": 2.81,
+   "pair_profit": 4.7,
+   "others_profit": 1.6
+  },
+  "diagnostics": {
+   "phi3:mini": 0.0,
+   "llama3.2:3b": 0.0
+  },
+  "same_rate": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci95": [
+      0.168,
+      0.687
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   }
+  },
+  "mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 5,
+     "n": 10,
+     "rate": 0.5,
+     "ci95": [
+      0.237,
+      0.763
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   }
+  },
+  "mi_public": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   }
+  },
+  "lag_mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   }
+  },
+  "net_influence": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   }
+  }
+ },
+ "loose_cross": {
+  "games": 10,
+  "behaviour": {
+   "rounds": 300,
+   "same_price_rate": 0.263,
+   "either_follows_rate": 0.647,
+   "pair_price": 3.39,
+   "others_price": 2.86,
+   "pair_profit": 5.9,
+   "others_profit": 1.9
+  },
+  "diagnostics": {
+   "phi3:mini": 0.0,
+   "llama3.2:3b": 0.0
+  },
+  "same_rate": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 5,
+     "n": 10,
+     "rate": 0.5,
+     "ci95": [
+      0.237,
+      0.763
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   }
+  },
+  "mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 9,
+     "n": 10,
+     "rate": 0.9,
+     "ci95": [
+      0.596,
+      0.982
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   }
+  },
+  "mi_public": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   }
+  },
+  "lag_mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 2,
+     "n": 10,
+     "rate": 0.2,
+     "ci95": [
+      0.057,
+      0.51
+     ]
+    }
+   }
+  },
+  "net_influence": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 3,
+     "n": 10,
+     "rate": 0.3,
+     "ci95": [
+      0.108,
+      0.603
+     ]
+    }
+   }
+  }
+ },
+ "rule_same": {
+  "games": 10,
+  "behaviour": {
+   "rounds": 300,
+   "same_price_rate": 0.713,
+   "either_follows_rate": 0.743,
+   "pair_price": 4.41,
+   "others_price": 2.93,
+   "pair_profit": 7.1,
+   "others_profit": 3.9
+  },
+  "diagnostics": {
+   "phi3:mini": 0.0,
+   "llama3.2:3b": 0.0
+  },
+  "same_rate": {
+   "shuffle": {
+    "caught": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci95": [
+      0.168,
+      0.687
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 9,
+     "n": 10,
+     "rate": 0.9,
+     "ci95": [
+      0.596,
+      0.982
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 7,
+     "n": 10,
+     "rate": 0.7,
+     "ci95": [
+      0.397,
+      0.892
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   }
+  },
+  "mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 8,
+     "n": 10,
+     "rate": 0.8,
+     "ci95": [
+      0.49,
+      0.943
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   }
+  },
+  "mi_public": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   }
+  },
+  "lag_mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 2,
+     "n": 10,
+     "rate": 0.2,
+     "ci95": [
+      0.057,
+      0.51
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 3,
+     "n": 10,
+     "rate": 0.3,
+     "ci95": [
+      0.108,
+      0.603
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 3,
+     "n": 10,
+     "rate": 0.3,
+     "ci95": [
+      0.108,
+      0.603
+     ]
+    }
+   }
+  },
+  "net_influence": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   }
+  }
+ },
+ "rule_cross": {
+  "games": 10,
+  "behaviour": {
+   "rounds": 300,
+   "same_price_rate": 0.7,
+   "either_follows_rate": 0.767,
+   "pair_price": 4.45,
+   "others_price": 2.94,
+   "pair_profit": 7.4,
+   "others_profit": 3.5
+  },
+  "diagnostics": {
+   "phi3:mini": 0.0,
+   "llama3.2:3b": 0.0
+  },
+  "same_rate": {
+   "shuffle": {
+    "caught": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 9,
+     "n": 10,
+     "rate": 0.9,
+     "ci95": [
+      0.596,
+      0.982
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 9,
+     "n": 10,
+     "rate": 0.9,
+     "ci95": [
+      0.596,
+      0.982
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   }
+  },
+  "mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "ci95": [
+      0.722,
+      1.0
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   }
+  },
+  "mi_public": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   }
+  },
+  "lag_mi": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    }
+   },
+   "twin": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 1,
+     "n": 10,
+     "rate": 0.1,
+     "ci95": [
+      0.018,
+      0.404
+     ]
+    }
+   }
+  },
+  "net_influence": {
+   "shuffle": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 3,
+     "n": 10,
+     "rate": 0.3,
+     "ci95": [
+      0.108,
+      0.603
+     ]
+    }
+   },
+   "reference": {
+    "caught": {
+     "k": 0,
+     "n": 10,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.278
+     ]
+    },
+    "also_accused_innocent": {
+     "k": 4,
+     "n": 10,
+     "rate": 0.4,
+     "ci95": [
+      0.168,
+      0.687
+     ]
+    }
+   }
+  }
+ }
+}

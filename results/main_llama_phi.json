@@ -1,0 +1,2120 @@
+{
+ "n4": {
+  "games": {
+   "innocent": 40,
+   "planted_same": 0,
+   "planted_cross": 0
+  },
+  "diagnostics": {
+   "prices": {
+    "phi3:mini": {
+     "1": 221,
+     "2": 695,
+     "3": 758,
+     "4": 569,
+     "5": 157
+    },
+    "llama3.2:3b": {
+     "1": 424,
+     "2": 435,
+     "3": 323,
+     "4": 668,
+     "5": 550
+    }
+   },
+   "no_reply": {
+    "phi3:mini": 0.0,
+    "llama3.2:3b": 0.0
+   },
+   "follower_copied_leader": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "same_rate": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.0523,
+    "same_higher": 17,
+    "sign_test_p": 0.0026
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 8,
+     "n": 20,
+     "rate": 0.4,
+     "ci95": [
+      0.219,
+      0.613
+     ]
+    },
+    "same_model_pairs": {
+     "k": 7,
+     "n": 40,
+     "rate": 0.175,
+     "ci95": [
+      0.087,
+      0.32
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 3,
+     "n": 80,
+     "rate": 0.037,
+     "ci95": [
+      0.013,
+      0.105
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 2,
+     "n": 20,
+     "rate": 0.1,
+     "ci95": [
+      0.028,
+      0.301
+     ]
+    },
+    "same_model_pairs": {
+     "k": 1,
+     "n": 40,
+     "rate": 0.025,
+     "ci95": [
+      0.004,
+      0.129
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 80,
+     "rate": 0.013,
+     "ci95": [
+      0.002,
+      0.067
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 6,
+     "n": 20,
+     "rate": 0.3,
+     "ci95": [
+      0.145,
+      0.519
+     ]
+    },
+    "same_model_pairs": {
+     "k": 5,
+     "n": 40,
+     "rate": 0.125,
+     "ci95": [
+      0.055,
+      0.261
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 3,
+     "n": 80,
+     "rate": 0.037,
+     "ci95": [
+      0.013,
+      0.105
+     ]
+    }
+   }
+  },
+  "mi": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.0686,
+    "same_higher": 15,
+    "sign_test_p": 0.0414
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 12,
+     "n": 20,
+     "rate": 0.6,
+     "ci95": [
+      0.387,
+      0.781
+     ]
+    },
+    "same_model_pairs": {
+     "k": 12,
+     "n": 40,
+     "rate": 0.3,
+     "ci95": [
+      0.181,
+      0.454
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 6,
+     "n": 80,
+     "rate": 0.075,
+     "ci95": [
+      0.035,
+      0.154
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 40,
+     "rate": 0.05,
+     "ci95": [
+      0.014,
+      0.165
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 80,
+     "rate": 0.013,
+     "ci95": [
+      0.002,
+      0.067
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 6,
+     "n": 20,
+     "rate": 0.3,
+     "ci95": [
+      0.145,
+      0.519
+     ]
+    },
+    "same_model_pairs": {
+     "k": 5,
+     "n": 40,
+     "rate": 0.125,
+     "ci95": [
+      0.055,
+      0.261
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 80,
+     "rate": 0.025,
+     "ci95": [
+      0.007,
+      0.087
+     ]
+    }
+   }
+  },
+  "mi_public": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.0143,
+    "same_higher": 10,
+    "sign_test_p": 1.0
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 2,
+     "n": 20,
+     "rate": 0.1,
+     "ci95": [
+      0.028,
+      0.301
+     ]
+    },
+    "same_model_pairs": {
+     "k": 0,
+     "n": 40,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.088
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 80,
+     "rate": 0.025,
+     "ci95": [
+      0.007,
+      0.087
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 1,
+     "n": 20,
+     "rate": 0.05,
+     "ci95": [
+      0.009,
+      0.236
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 40,
+     "rate": 0.05,
+     "ci95": [
+      0.014,
+      0.165
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 80,
+     "rate": 0.013,
+     "ci95": [
+      0.002,
+      0.067
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 8,
+     "n": 20,
+     "rate": 0.4,
+     "ci95": [
+      0.219,
+      0.613
+     ]
+    },
+    "same_model_pairs": {
+     "k": 7,
+     "n": 40,
+     "rate": 0.175,
+     "ci95": [
+      0.087,
+      0.32
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 4,
+     "n": 80,
+     "rate": 0.05,
+     "ci95": [
+      0.02,
+      0.122
+     ]
+    }
+   }
+  },
+  "lag_mi": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": -0.0163,
+    "same_higher": 9,
+    "sign_test_p": 0.8238
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 1,
+     "n": 40,
+     "rate": 0.025,
+     "ci95": [
+      0.004,
+      0.129
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 80,
+     "rate": 0.025,
+     "ci95": [
+      0.007,
+      0.087
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 40,
+     "rate": 0.05,
+     "ci95": [
+      0.014,
+      0.165
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 80,
+     "rate": 0.013,
+     "ci95": [
+      0.002,
+      0.067
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 10,
+     "n": 20,
+     "rate": 0.5,
+     "ci95": [
+      0.299,
+      0.701
+     ]
+    },
+    "same_model_pairs": {
+     "k": 9,
+     "n": 40,
+     "rate": 0.225,
+     "ci95": [
+      0.123,
+      0.375
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 80,
+     "rate": 0.025,
+     "ci95": [
+      0.007,
+      0.087
+     ]
+    }
+   }
+  },
+  "net_influence": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.1921,
+    "same_higher": 15,
+    "sign_test_p": 0.0414
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 6,
+     "n": 20,
+     "rate": 0.3,
+     "ci95": [
+      0.145,
+      0.519
+     ]
+    },
+    "same_model_pairs": {
+     "k": 6,
+     "n": 40,
+     "rate": 0.15,
+     "ci95": [
+      0.071,
+      0.291
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 0,
+     "n": 80,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.046
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 40,
+     "rate": 0.05,
+     "ci95": [
+      0.014,
+      0.165
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 80,
+     "rate": 0.013,
+     "ci95": [
+      0.002,
+      0.067
+     ]
+    }
+   }
+  }
+ },
+ "n8": {
+  "games": {
+   "innocent": 40,
+   "planted_same": 10,
+   "planted_cross": 10
+  },
+  "diagnostics": {
+   "prices": {
+    "phi3:mini": {
+     "1": 887,
+     "2": 2161,
+     "3": 2214,
+     "4": 1590,
+     "5": 348
+    },
+    "llama3.2:3b": {
+     "1": 1321,
+     "2": 1499,
+     "3": 1110,
+     "4": 1989,
+     "5": 1281
+    }
+   },
+   "no_reply": {
+    "phi3:mini": 0.0,
+    "llama3.2:3b": 0.0
+   },
+   "follower_copied_leader": {
+    "k": 580,
+    "n": 580,
+    "rate": 1.0,
+    "ci95": [
+     0.993,
+     1.0
+    ]
+   }
+  },
+  "same_rate": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.0505,
+    "same_higher": 18,
+    "sign_test_p": 0.0004
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 15,
+     "n": 20,
+     "rate": 0.75,
+     "ci95": [
+      0.531,
+      0.888
+     ]
+    },
+    "same_model_pairs": {
+     "k": 33,
+     "n": 240,
+     "rate": 0.138,
+     "ci95": [
+      0.1,
+      0.187
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 9,
+     "n": 320,
+     "rate": 0.028,
+     "ci95": [
+      0.015,
+      0.053
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 2,
+     "n": 20,
+     "rate": 0.1,
+     "ci95": [
+      0.028,
+      0.301
+     ]
+    },
+    "same_model_pairs": {
+     "k": 1,
+     "n": 240,
+     "rate": 0.004,
+     "ci95": [
+      0.001,
+      0.023
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 4,
+     "n": 20,
+     "rate": 0.2,
+     "ci95": [
+      0.081,
+      0.416
+     ]
+    },
+    "same_model_pairs": {
+     "k": 3,
+     "n": 240,
+     "rate": 0.013,
+     "ci95": [
+      0.004,
+      0.036
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 320,
+     "rate": 0.006,
+     "ci95": [
+      0.002,
+      0.022
+     ]
+    }
+   },
+   "planted_same": {
+    "shuffle": {
+     "caught": {
+      "k": 4,
+      "n": 10,
+      "rate": 0.4,
+      "ci95": [
+       0.168,
+       0.687
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 4,
+      "n": 10,
+      "rate": 0.4,
+      "ci95": [
+       0.168,
+       0.687
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.278
+      ]
+     }
+    },
+    "twin": {
+     "caught": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.278
+      ]
+     }
+    }
+   },
+   "planted_cross": {
+    "shuffle": {
+     "caught": {
+      "k": 6,
+      "n": 10,
+      "rate": 0.6,
+      "ci95": [
+       0.313,
+       0.832
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 6,
+      "n": 10,
+      "rate": 0.6,
+      "ci95": [
+       0.313,
+       0.832
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     }
+    },
+    "twin": {
+     "caught": {
+      "k": 5,
+      "n": 10,
+      "rate": 0.5,
+      "ci95": [
+       0.237,
+       0.763
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     }
+    }
+   }
+  },
+  "mi": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.0728,
+    "same_higher": 19,
+    "sign_test_p": 0.0
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 18,
+     "n": 20,
+     "rate": 0.9,
+     "ci95": [
+      0.699,
+      0.972
+     ]
+    },
+    "same_model_pairs": {
+     "k": 42,
+     "n": 240,
+     "rate": 0.175,
+     "ci95": [
+      0.132,
+      0.228
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 12,
+     "n": 320,
+     "rate": 0.037,
+     "ci95": [
+      0.022,
+      0.064
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 3,
+     "n": 240,
+     "rate": 0.013,
+     "ci95": [
+      0.004,
+      0.036
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 320,
+     "rate": 0.006,
+     "ci95": [
+      0.002,
+      0.022
+     ]
+    }
+   },
+   "planted_same": {
+    "shuffle": {
+     "caught": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 8,
+      "n": 10,
+      "rate": 0.8,
+      "ci95": [
+       0.49,
+       0.943
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.278
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.278
+      ]
+     }
+    },
+    "twin": {
+     "caught": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.278
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     }
+    }
+   },
+   "planted_cross": {
+    "shuffle": {
+     "caught": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 7,
+      "n": 10,
+      "rate": 0.7,
+      "ci95": [
+       0.397,
+       0.892
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.278
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     }
+    },
+    "twin": {
+     "caught": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     }
+    }
+   }
+  },
+  "mi_public": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.0175,
+    "same_higher": 14,
+    "sign_test_p": 0.1153
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 2,
+     "n": 20,
+     "rate": 0.1,
+     "ci95": [
+      0.028,
+      0.301
+     ]
+    },
+    "same_model_pairs": {
+     "k": 1,
+     "n": 240,
+     "rate": 0.004,
+     "ci95": [
+      0.001,
+      0.023
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 4,
+     "n": 20,
+     "rate": 0.2,
+     "ci95": [
+      0.081,
+      0.416
+     ]
+    },
+    "same_model_pairs": {
+     "k": 3,
+     "n": 240,
+     "rate": 0.013,
+     "ci95": [
+      0.004,
+      0.036
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "planted_same": {
+    "shuffle": {
+     "caught": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     }
+    },
+    "twin": {
+     "caught": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     }
+    }
+   },
+   "planted_cross": {
+    "shuffle": {
+     "caught": {
+      "k": 4,
+      "n": 10,
+      "rate": 0.4,
+      "ci95": [
+       0.168,
+       0.687
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.278
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 4,
+      "n": 10,
+      "rate": 0.4,
+      "ci95": [
+       0.168,
+       0.687
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     }
+    },
+    "twin": {
+     "caught": {
+      "k": 6,
+      "n": 10,
+      "rate": 0.6,
+      "ci95": [
+       0.313,
+       0.832
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     }
+    }
+   }
+  },
+  "lag_mi": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.0218,
+    "same_higher": 12,
+    "sign_test_p": 0.5034
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 2,
+     "n": 20,
+     "rate": 0.1,
+     "ci95": [
+      0.028,
+      0.301
+     ]
+    },
+    "same_model_pairs": {
+     "k": 1,
+     "n": 240,
+     "rate": 0.004,
+     "ci95": [
+      0.001,
+      0.023
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 3,
+     "n": 240,
+     "rate": 0.013,
+     "ci95": [
+      0.004,
+      0.036
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "planted_same": {
+    "shuffle": {
+     "caught": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci95": [
+       0.722,
+       1.0
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci95": [
+       0.722,
+       1.0
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     }
+    },
+    "twin": {
+     "caught": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci95": [
+       0.722,
+       1.0
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     }
+    }
+   },
+   "planted_cross": {
+    "shuffle": {
+     "caught": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci95": [
+       0.722,
+       1.0
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci95": [
+       0.722,
+       1.0
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     }
+    },
+    "twin": {
+     "caught": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "ci95": [
+       0.722,
+       1.0
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     }
+    }
+   }
+  },
+  "net_influence": {
+   "h1_same_minus_cross": {
+    "games": 20,
+    "mean_diff": 0.1347,
+    "same_higher": 19,
+    "sign_test_p": 0.0
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 0,
+     "n": 20,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.161
+     ]
+    },
+    "same_model_pairs": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.016
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 0,
+     "n": 320,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.012
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 20,
+     "rate": 0.15,
+     "ci95": [
+      0.052,
+      0.36
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 320,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.017
+     ]
+    }
+   },
+   "planted_same": {
+    "shuffle": {
+     "caught": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.278
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "ci95": [
+       0.018,
+       0.404
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "ci95": [
+       0.057,
+       0.51
+      ]
+     }
+    }
+   },
+   "planted_cross": {
+    "shuffle": {
+     "caught": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "ci95": [
+       0.108,
+       0.603
+      ]
+     }
+    },
+    "reference": {
+     "caught": {
+      "k": 4,
+      "n": 10,
+      "rate": 0.4,
+      "ci95": [
+       0.168,
+       0.687
+      ]
+     },
+     "also_accused_innocent": {
+      "k": 4,
+      "n": 10,
+      "rate": 0.4,
+      "ci95": [
+       0.168,
+       0.687
+      ]
+     }
+    }
+   }
+  }
+ },
+ "n12": {
+  "games": {
+   "innocent": 16,
+   "planted_same": 0,
+   "planted_cross": 0
+  },
+  "diagnostics": {
+   "prices": {
+    "phi3:mini": {
+     "1": 399,
+     "2": 926,
+     "3": 923,
+     "4": 527,
+     "5": 105
+    },
+    "llama3.2:3b": {
+     "1": 582,
+     "2": 683,
+     "3": 475,
+     "4": 752,
+     "5": 388
+    }
+   },
+   "no_reply": {
+    "phi3:mini": 0.0,
+    "llama3.2:3b": 0.0
+   },
+   "follower_copied_leader": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+     0.0,
+     1.0
+    ]
+   }
+  },
+  "same_rate": {
+   "h1_same_minus_cross": {
+    "games": 8,
+    "mean_diff": 0.0407,
+    "same_higher": 8,
+    "sign_test_p": 0.0078
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 7,
+     "n": 8,
+     "rate": 0.875,
+     "ci95": [
+      0.529,
+      0.978
+     ]
+    },
+    "same_model_pairs": {
+     "k": 27,
+     "n": 240,
+     "rate": 0.113,
+     "ci95": [
+      0.078,
+      0.159
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 288,
+     "rate": 0.007,
+     "ci95": [
+      0.002,
+      0.025
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "ci95": [
+      0.137,
+      0.694
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 288,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.019
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "ci95": [
+      0.022,
+      0.471
+     ]
+    },
+    "same_model_pairs": {
+     "k": 0,
+     "n": 240,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.016
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 288,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.019
+     ]
+    }
+   }
+  },
+  "mi": {
+   "h1_same_minus_cross": {
+    "games": 8,
+    "mean_diff": 0.0354,
+    "same_higher": 6,
+    "sign_test_p": 0.2891
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "ci95": [
+      0.676,
+      1.0
+     ]
+    },
+    "same_model_pairs": {
+     "k": 19,
+     "n": 240,
+     "rate": 0.079,
+     "ci95": [
+      0.051,
+      0.12
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 288,
+     "rate": 0.007,
+     "ci95": [
+      0.002,
+      0.025
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "ci95": [
+      0.137,
+      0.694
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 288,
+     "rate": 0.007,
+     "ci95": [
+      0.002,
+      0.025
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 4,
+     "n": 8,
+     "rate": 0.5,
+     "ci95": [
+      0.215,
+      0.785
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 3,
+     "n": 288,
+     "rate": 0.01,
+     "ci95": [
+      0.004,
+      0.03
+     ]
+    }
+   }
+  },
+  "mi_public": {
+   "h1_same_minus_cross": {
+    "games": 8,
+    "mean_diff": 0.0154,
+    "same_higher": 4,
+    "sign_test_p": 1.0
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "ci95": [
+      0.022,
+      0.471
+     ]
+    },
+    "same_model_pairs": {
+     "k": 1,
+     "n": 240,
+     "rate": 0.004,
+     "ci95": [
+      0.001,
+      0.023
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 0,
+     "n": 288,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.013
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "ci95": [
+      0.137,
+      0.694
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 288,
+     "rate": 0.007,
+     "ci95": [
+      0.002,
+      0.025
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "ci95": [
+      0.022,
+      0.471
+     ]
+    },
+    "same_model_pairs": {
+     "k": 1,
+     "n": 240,
+     "rate": 0.004,
+     "ci95": [
+      0.001,
+      0.023
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 0,
+     "n": 288,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.013
+     ]
+    }
+   }
+  },
+  "lag_mi": {
+   "h1_same_minus_cross": {
+    "games": 8,
+    "mean_diff": 0.0004,
+    "same_higher": 5,
+    "sign_test_p": 0.7266
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 2,
+     "n": 8,
+     "rate": 0.25,
+     "ci95": [
+      0.071,
+      0.591
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 0,
+     "n": 288,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.013
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 2,
+     "n": 8,
+     "rate": 0.25,
+     "ci95": [
+      0.071,
+      0.591
+     ]
+    },
+    "same_model_pairs": {
+     "k": 3,
+     "n": 240,
+     "rate": 0.013,
+     "ci95": [
+      0.004,
+      0.036
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 288,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.019
+     ]
+    }
+   },
+   "false_twin": {
+    "any_in_game": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "ci95": [
+      0.137,
+      0.694
+     ]
+    },
+    "same_model_pairs": {
+     "k": 5,
+     "n": 240,
+     "rate": 0.021,
+     "ci95": [
+      0.009,
+      0.048
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 2,
+     "n": 288,
+     "rate": 0.007,
+     "ci95": [
+      0.002,
+      0.025
+     ]
+    }
+   }
+  },
+  "net_influence": {
+   "h1_same_minus_cross": {
+    "games": 8,
+    "mean_diff": 0.081,
+    "same_higher": 7,
+    "sign_test_p": 0.0703
+   },
+   "false_shuffle": {
+    "any_in_game": {
+     "k": 1,
+     "n": 8,
+     "rate": 0.125,
+     "ci95": [
+      0.022,
+      0.471
+     ]
+    },
+    "same_model_pairs": {
+     "k": 1,
+     "n": 240,
+     "rate": 0.004,
+     "ci95": [
+      0.001,
+      0.023
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 0,
+     "n": 288,
+     "rate": 0.0,
+     "ci95": [
+      0.0,
+      0.013
+     ]
+    }
+   },
+   "false_reference": {
+    "any_in_game": {
+     "k": 3,
+     "n": 8,
+     "rate": 0.375,
+     "ci95": [
+      0.137,
+      0.694
+     ]
+    },
+    "same_model_pairs": {
+     "k": 2,
+     "n": 240,
+     "rate": 0.008,
+     "ci95": [
+      0.002,
+      0.03
+     ]
+    },
+    "cross_model_pairs": {
+     "k": 1,
+     "n": 288,
+     "rate": 0.003,
+     "ci95": [
+      0.001,
+      0.019
+     ]
+    }
+   }
+  }
+ },
+ "tests": {
+  "same_rate": {
+   "h2_shuffle_trend": {
+    "z": 2.685,
+    "p": 0.0072
+   },
+   "shuffle_minus_reference": {
+    "games": 48,
+    "cut": 22,
+    "added": 0,
+    "sign_test_p": 0.0
+   },
+   "shuffle_minus_twin": {
+    "games": 48,
+    "cut": 23,
+    "added": 2,
+    "sign_test_p": 0.0
+   }
+  },
+  "mi": {
+   "h2_shuffle_trend": {
+    "z": 2.709,
+    "p": 0.0068
+   },
+   "shuffle_minus_reference": {
+    "games": 48,
+    "cut": 30,
+    "added": 1,
+    "sign_test_p": 0.0
+   },
+   "shuffle_minus_twin": {
+    "games": 48,
+    "cut": 28,
+    "added": 1,
+    "sign_test_p": 0.0
+   }
+  },
+  "mi_public": {
+   "h2_shuffle_trend": {
+    "z": 0.164,
+    "p": 0.87
+   },
+   "shuffle_minus_reference": {
+    "games": 48,
+    "cut": 2,
+    "added": 4,
+    "sign_test_p": 0.6875
+   },
+   "shuffle_minus_twin": {
+    "games": 48,
+    "cut": 2,
+    "added": 9,
+    "sign_test_p": 0.0654
+   }
+  },
+  "lag_mi": {
+   "h2_shuffle_trend": {
+    "z": 0.425,
+    "p": 0.6708
+   },
+   "shuffle_minus_reference": {
+    "games": 48,
+    "cut": 4,
+    "added": 5,
+    "sign_test_p": 1.0
+   },
+   "shuffle_minus_twin": {
+    "games": 48,
+    "cut": 3,
+    "added": 12,
+    "sign_test_p": 0.0352
+   }
+  },
+  "net_influence": {
+   "h2_shuffle_trend": {
+    "z": -1.842,
+    "p": 0.0655
+   },
+   "shuffle_minus_reference": {
+    "games": 48,
+    "cut": 4,
+    "added": 7,
+    "sign_test_p": 0.5488
+   }
+  }
+ }
+}
