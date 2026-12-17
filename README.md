@@ -12,8 +12,9 @@ accuse innocent same-model agents, and can a monitor be calibrated to stop doing
 These monitors measure shared behaviour, which is not the same as collusion: agents can act alike because they share
 weights, see the same public signal, or made a deal.
 
-- **Innocent copies get accused.** Standard monitors flagged innocent same-model pairs 4 to 16 times as often as mixed-model
-  pairs. Games with at least one false accusation rose from 60% to 90% to 100% at 4, 8 and 12 agents (mutual information, first model pair).
+- **Innocent copies get accused.** In the first model pair, same-price rate and mutual information flagged innocent same-model
+  pairs 4 to 16 times as often as mixed-model pairs. Games with at least one false accusation rose from 60% to 90% to 100% at
+  4, 8 and 12 agents (mutual information). The second pair shows the same rise, with a weaker gap for mutual information.
 - **Calibration helps, at a cost.** Known-innocent pairs, or a twin replay that needs no labels, cut this to 15-50% of games.
   Colluders who copy only half the time are then missed more often.
 - **No flag is not proof of innocence.** A loose deal between two LLMs earned about 3 times the other firms' profit, and none
